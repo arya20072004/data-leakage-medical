@@ -99,6 +99,10 @@ The first two cells of notebook 06 expect an NVIDIA GPU.
 
 Wagner et al. (2020), PTB-XL, a large publicly available electrocardiography dataset, *Scientific Data*. Available from [PhysioNet](https://physionet.org/content/ptb-xl/1.0.3/) under CC BY 4.0.
 
+## License
+
+The code is under the [MIT License](LICENSE). The PTB-XL data is not included here and has its own licence, CC BY 4.0.
+
 ---
 
 Made by Arya Borhade. More projects on [my portfolio](https://arya-borhade.vercel.app/).
